@@ -1,0 +1,24 @@
+/* 글꼴/폭/줄간격 정리 */
+html {box-sizing: border-box;}
+*, *::before, *::after {box-sizing: inherit;}
+
+/* 제목 간격 */
+h1, h2 {margin: 0.8em 0 0.04em;}
+
+/* 내비게이션 리스트 가로 배치 */
+nav ul {display: flex; gap: 12px; padding: 0; margin: 0; list-style: none;}
+
+/* 표 가독성 */
+table {border-collapse: collapse; width: 100%; margin: 12px 0;}
+th, td {border: 1px solid #ddd; padding: 8px; text-align: left;}
+thead th {background: #7f7f7f;}
+
+/* 폼 레이아웃 */
+form div {margin: 8px 0;}
+input, select, textarea, button {font: inherit; padding: 6px 8px;}
+button{cursor: pointer;}
+
+/* 스킵링크 접근성(포커스 되면 보이게) */
+a[href="#main"]:focus {position: static !important; display: inline-block; padding: 8px; background: #000; color: #fff}
+
+img {max-width: 100%; height: auto;}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head> 
+    <link rel="stylesheet" href="asset/css/style.css">
+    <link rel="icon" href="asset/images/favicon.png">
+
+    <meta property="og:title" content="세과영 | HTML 연습">
+    <meta property="og:description" content="처음 만드는 내 HTML 사이트">
+    <meta property="og:image" content="assets/images/yamadaanna.png">
+    <meta property="og:type" content="website">
+
+    <!-- MathJax v3: TeX → HTML -->
+    <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],      // 인라인: $...$
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],   // 디스플레이: $$...$$
+        tags: 'ams'                                    // (선택) 수식 번호 스타일
+      },
+      svg: { fontCache: 'global' } 
+    };
+    </script>
+
+    <script async id="MathJax-script"
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <meta charset="utf-8">
+    <title>세과영의 첫 페이지</title>
+    <meta name="viewport" content="width=divce-width, intial-scale=1">
+  </head>
+
+  <body>
+    <header>
+      <div id="top"></div>
+      <a href="#main" style="position:absolute;left:-9999px;">본문으로 건너뛰기</a>
+      <h1>세과영의 첫 페이지</h1>
+      <nav aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#about">소개</a></li>
+          <li><a href="#links">링크</a></li>
+          <li><a href="#latexs">수식 연습</a></li>
+          <li><a href="#study-plan">학습 계획</a></li>
+          <li><a href="#contact">연락</a></li>
+          <li><a href="about.html">소개(별도 페이지)</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="about">
+        <h2>소개</h2>
+        <p>HTML 초보자!</p>
+         <figure>
+          <img src= "./asset/images/yamadaanna.jpg" alt="my favorite" width="200">
+          <figcaption>내가 가장 좋아 하는 캐릭터</figcaption>
+        </figure>
+      </section>
+
+      <section id="links">
+        <h2>링크</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/ko/" target="_blank" rel="noopener">MDN</a></li>
+          <li><a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener">HTML 표준</a></li>
+          <li><a href="https://web.dev/learn/html" target="_blank" rel="noopener">web.dev HTML</a></li>
+        </ul>
+      </section>
+
+      <section id="latexs">
+        <h2>수식 연습</h2>
+        <p>수식을 이렇게 쓰면 자연스러울까? $f(x)$자연스러울지...</p>
+        이렇게는? $\varepsilon$ 이건 별론가
+        <p>이렇게는? $\varepsilon$ 이건 별론가<br>sd</p>
+        $$\int^x_1\frac{1}{t}dt = \ln x$$
+      </section>
+
+      <!-- 1.표 연습 -->
+      <section id="study-plan">
+        <h2>학습 계획</h2>
+
+        <table>
+          <caption>4주 HTML 학습 계획</caption>
+          <thead>
+            <tr>
+              <th scope="col">주차</th>
+              <th scope="col">핵심 주제</th>
+              <th scope="col">미니 과제</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="'row">1주차</th>
+              <td>기본 태그, 문서 구조</td>
+              <td>내 소개 페이지 만들기</td>
+            </tr>
+            <tr>
+              <th scope="row">2주차</th>
+              <td>시맨틱 태그</td>
+              <td>공부 노트 템플릿</td>
+            </tr>
+            <tr>
+              <th scope="row">3주차</th>
+              <td>폼 & 접근성</td>
+              <td>방명록 폼</td>
+            </tr>
+            <tr>
+              <th scope="row">4주차</th>
+              <td>날짜</td>
+              <td>날짜 입력</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 2.폼 연습 -->
+      <section id="contact">
+        <h2>연락</h2>
+        
+        <form method="get" action="">
+          <fieldset>
+            <legend>연락 정보</legend>
+
+            <div>
+              <label for="name">이름</label>
+              <input id="name" name="name" type="text" placeholder="조병진" requried>
+            </div>
+
+            <div>
+              <label for="email">이메일</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+
+            <div>
+              <label for="date">연락 희망 날짜</label>
+              <input id="date" name="date" type="date">
+            </div>
+
+            <div>
+              <label for="topic">문의 주제</label>
+              <select id="topic" name="topic" required>
+                <option value="" selected disabled>주제를 선택하세요</option>
+                <option value="html">HTML 기초</option>
+                <option value="css">CSS 기초</option>
+                <option value="deploy">배포(GitHub Pages)</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>선호 사항</legend>
+
+            <div>
+              <span>진도 속도</span>
+              <label><input type="radio" name="pace" value="slow" checked>천천히</label>
+              <label><input type="radio" name="pace" value="normal" checked>보통</label>
+              <label><input type="radio" name="pace" value="fast" checked>빠르게</label>
+            </div>
+
+            <div>
+              <label>
+                <input type="checkbox" name="newsletter" value="yes">
+                새 글 알림 이메일 받기
+              </label>
+            </div>
+          </fieldset>
+
+          <div>
+            <label for="message">메세지</label>
+            <textarea id="message" name="message" rows="3" placeholder="아자아자 화이팅!"></textarea>
+          </div>
+
+          <button type="submit">보내기</button>
+        </form>
+      </section>
+    </main>
+    
+    <footer>
+      <p>문의: <a href="mailto:shangchu1222@gmail.com">shangchu1222@gmail.com</a></p>
+      <p>전화: <a href="tel:+821033947678">+821033947678</a></p>
+      <p><a href="#top">맨 위로</a></p>
+      <small>@2025 세과영</small>
+    </footer>
+  </body>
+</html>
